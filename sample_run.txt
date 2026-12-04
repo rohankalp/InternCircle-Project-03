@@ -1,0 +1,55 @@
+========== PERSONAL EXPENSE TRACKER ==========
+1. Add expense
+2. View all expenses
+3. Filter expenses
+4. Expense summary
+5. Quit
+Choose an option (1-5): 2
+
+========== ALL EXPENSES ==========
+------------------------------------------------------------------------------
+Date         Category        Description                         Amount
+------------------------------------------------------------------------------
+2026-10-04   Food            Lunch                               120.50
+2026-10-05   Travel          Bus fare                              40.00
+2026-10-06   Study           Notebook                              85.00
+2026-10-08   Bills           Mobile recharge                      299.00
+2026-10-10   Fun             Movie ticket                         180.00
+2026-11-02   Food            Groceries                            450.75
+2026-11-04   Travel          Auto fare                             75.00
+2026-11-07   Study           Pens and files                        65.00
+2026-11-12   Bills           Internet bill                        499.00
+2026-11-15   Food            Snacks                                90.00
+------------------------------------------------------------------------------
+Number of expenses: 10
+
+========== PERSONAL EXPENSE TRACKER ==========
+1. Add expense
+2. View all expenses
+3. Filter expenses
+4. Expense summary
+5. Quit
+Choose an option (1-5): 4
+
+========== EXPENSE SUMMARY ==========
+Category                     Total
+----------------------------------
+Bills                       798.00
+Food                        661.25
+Fun                         180.00
+Study                       150.00
+Travel                      115.00
+----------------------------------
+Grand total                1904.25
+
+Biggest single expense:
+Internet bill (Bills) - 499.00 on 2026-11-12
+
+========== PERSONAL EXPENSE TRACKER ==========
+1. Add expense
+2. View all expenses
+3. Filter expenses
+4. Expense summary
+5. Quit
+Choose an option (1-5): 5
+Your expenses are saved. Goodbye!

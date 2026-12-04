@@ -1,0 +1,10 @@
+Project: Personal Expense Tracker with CSV
+
+I created this Personal Expense Tracker using Python. It allows me to add expenses with a date, category, description and amount. I can view all expenses, filter them by category or month, and see the total amount spent in each category. It also displays the grand total and the biggest single expense.
+
+The program stores the information in an expenses.csv file using Python's csv module. The file is created with the required headings if it is not already available. I also added validation for dates and amounts so that incorrect dates, non-numeric amounts and negative amounts are not saved.
+
+One problem I fixed:
+A CSV file could be difficult to locate when the program was started from a different terminal folder. I fixed this by using pathlib to keep expenses.csv in the same folder as the Python program.
+
+Technologies and concepts used: Python, CSV file handling, dictionaries, functions, loops, conditional statements, date validation and exception handling.
